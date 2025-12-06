@@ -1,0 +1,19 @@
+{
+  "name": "integer-overflow-demo",
+  "version": "1.0.0",
+  "description": "Demo Hardhat project showing integer overflow/underflow exploit and fixes",
+  "scripts": {
+    "test": "npx hardhat test",
+    "md-to-pdf": "node ./scripts/md-to-pdf.js",
+    "build-pdf": "npm run md-to-pdf"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "@openzeppelin/contracts": "^3.4.0",
+    "chai": "^4.3.7",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.17.0",
+    "marked": "^17.0.1",
+    "puppeteer": "^24.32.0"
+  }
+}
